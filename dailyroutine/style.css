@@ -1,0 +1,8 @@
+body{font-family:-apple-system,"Helvetica Neue",Helvetica,Arial,sans-serif;max-width:720px;margin:0 auto;padding:1em;line-height:1.5;color:#222}
+h1{font-size:1.6em}h2{font-size:1.2em;margin-top:1.6em}
+@media (prefers-color-scheme:dark){body{background:#111;color:#ddd}a{color:#6cb0ff}}
+
+nav{display:flex;flex-wrap:wrap;gap:1em;padding:0 0 14px;border-bottom:1px solid #999}
+.notice{border:1px solid #b48329;border-radius:8px;padding:12px;background:#fff4d8;color:#342500}
+li{margin:5px 0} footer{margin-top:2em;border-top:1px solid #999;padding-top:1em}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
